@@ -1,1 +1,1 @@
-void-ent-bet-gamma.trycloudflare.com
+warning-bulletin-scan-timer.trycloudflare.com
